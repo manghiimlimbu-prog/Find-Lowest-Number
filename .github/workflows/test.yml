@@ -1,5 +1,4 @@
 name: Test Find Lowest Number
-
 on:
   push:
 
